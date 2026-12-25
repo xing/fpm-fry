@@ -129,7 +129,7 @@ describe 'FPM::Fry::Plugin::Config' do
         recipe.packages[0].apply(package)
       end
 
-      it "removes all but the explictly added files" do
+      it "removes all but the explicitly added files" do
         expect(package.config_files).to eq ['etc/foo', 'etc/bar/baz']
       end
     end

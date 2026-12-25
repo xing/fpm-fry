@@ -72,8 +72,8 @@ module FPM::Fry::Plugin::Config
         callback = Callback.new({'etc' => true})
         builder.output_hooks << callback
       end
-      # This looks kind of dirty. The callback tells the cook comamnd that the 
-      # user has explictly used the config plugin. This way the cook command 
+      # This looks kind of dirty. The callback tells the cook command that the 
+      # user has explicitly used the config plugin. This way the cook command 
       # can hint the user to use this plugin if config files were automatically 
       # added.
       if !options[IMPLICIT]

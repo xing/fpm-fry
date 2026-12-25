@@ -165,7 +165,7 @@ echo "lol"
 BASH
 ```
 
-- `before_build` runs all comamnds before the actual build happens ( since 0.2.1, experimental )
+- `before_build` runs all commands before the actual build happens ( since 0.2.1, experimental )
 
 ```ruby
 before_build do
