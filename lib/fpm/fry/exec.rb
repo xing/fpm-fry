@@ -23,7 +23,7 @@ module FPM
         # @param [Hash] options
         # @option options [Cabin::Channel] :logger
         # @option options [String] :description human readable string to describe what the command is doing
-        # @option options [String] :stdin_data data to write to stding
+        # @option options [String] :stdin_data data to write to stdin
         # @option options [String] :chdir directory to change to
         # @return [String] stdout
         # @raise [FPM::Fry::Exec::Failed] when exitcode != 0

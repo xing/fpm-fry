@@ -62,7 +62,7 @@ module FPM::Fry::Plugin ; module Service
     # @overload user
     #   @return [String] the linux user this service should run as
     # @overload user( name )
-    #   @param  [String] name new linx user this service should run as
+    #   @param  [String] name new linux user this service should run as
     #   @return [String] the linux user this service should run as
     def user( n = nil )
       if n

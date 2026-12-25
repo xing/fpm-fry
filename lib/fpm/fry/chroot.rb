@@ -1,7 +1,7 @@
 require 'fpm/fry/with_data'
 module FPM ; module Fry
   # Helper class for filesystem operations inside staging directory.
-  # Resolves all symlinks relativ to a given base directory.
+  # Resolves all symlinks relative to a given base directory.
   class Chroot
 
     attr :base
